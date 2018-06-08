@@ -1,13 +1,15 @@
-Open platform api has several part:
+# Open platform api has several part:
 1. [Third Part App Token](./1.-Third-Part-App-Token)
 2. [Third Part App Login Process](./2.-Third-Part-App-Login-Process)
 3. [Third Part App Get Unique Studio Info](./3.-Third-Part-App-Get-Unique-Studio-Info)
 
-1. Auth Method
+# ATTENTION
+
+## 1. Auth Method
 * Get your `token` from [Third Part App Token](./1.-Third-Part-App-Token)
 * When requesting, add `TOKEN: the token you got` in header
 
-2. Internal Error Respond Example
+## 2. Internal Error Respond Example
 
 **Code** : `400 BAD REQUEST`
 
