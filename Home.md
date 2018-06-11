@@ -1,8 +1,8 @@
 # Open platform api has several part:
-1. [Third Party App Token](./1.-Third-Part-App-Token)
-2. [Third Party App Login Process](./2.-Third-Part-App-Login-Process)
-3. [Third Party App Get Unique Studio Info](./3.-Third-Part-App-Get-Unique-Studio-Info)
-4. [Third Party App Push Message](./4.-Third-Part-App-Push-Message)
+1. [Third Party App Token](./1.-Third-Party-App-Token)
+2. [Third Party App Login Process](./2.-Third-Party-App-Login-Process)
+3. [Third Party App Get Unique Studio Info](./3.-Third-Party-App-Get-Unique-Studio-Info)
+4. [Third Party App Push Message](./4.-Third-Party-App-Push-Message)
 # ATTENTION
 
 ## 1. Auth Method
