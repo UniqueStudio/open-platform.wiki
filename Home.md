@@ -6,8 +6,8 @@
 # ATTENTION
 
 ## 1. Auth Method
-* Get your `token` from [Third Part App Token](./1.-Third-Part-App-Token)
-* When requesting, add `TOKEN: the token you got` in header
+* Get your `Access Key` from [Third Part App Access Key](./1.-Third-Party-APP-Access-Key)
+* When requesting, add `AccessKey: the AccessKey you got` in header
 
 ## 2. Internal Error Respond Example
 
